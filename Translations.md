@@ -16,6 +16,7 @@ They will be changed when the process becomes automated in one of the next relea
 **to the 6th line of each translated file with the tag `@translated` and your name on the right of the tag**.
 Use available language packages as examples.
 2. Give us the information about your translation and necessary links in [extension's topic on phpbb.com](https://www.phpbb.com/community/viewtopic.php?f=456&t=2256956) or in [Issues section in this repository](https://github.com/BoardTools/upload/issues).
+3. Then we will create a language branch for you in extension's repository. **Please send your PRs for language packages to the corresponding language branches.**
 
 The information about your translation should include:
 
@@ -38,11 +39,13 @@ NOTE: the previous version of Upload Extensions contains some language packages 
 
 The version checking of language packages is one of planned features for the next releases of Upload Extensions.
 
-## Why should I avoid pull requests with translations?
+## Why should I avoid direct pull requests with translations?
 The new version of Upload Extensions comes with lots of new features.
 Maintenance of all language packages became a difficult task to do
 (because we need to contact authors each time a new portion of language variables is added).
 
 Moreover the new feature for language packages management is planned to be implemented in one of the next releases of Upload Extensions.
+
+**Please send your PRs for language packages to the corresponding language branches.**
 
 The extension becomes a bigger project, now is the time when its language packages should be maintained separately by their authors.
