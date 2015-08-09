@@ -6,6 +6,7 @@ Here is the list with the links to currently available language packages for Upl
 
 * **British English** - comes with the core package of the extension.
 * **Русский (Russian)** - [ЗАГРУЗИТЬ](https://github.com/lavigor/upload_ru/archive/master.zip) (версия `3.1.2-dev`, [репозиторий](https://github.com/lavigor/upload_ru))
+* **اللغة العربية (Arabic)** - [تحميل](https://github.com/BoardTools/upload/archive/ar.zip) (النسخة `3.1.2`)
 * *Isn't your language listed here? You can become a translator!*
 
 ## How to create a new language package for Upload Extensions?
